@@ -1,0 +1,50 @@
+.container{
+    background-color: burlywood;
+    color: rgb(37, 0, 0);
+}
+
+
+
+.row{
+    
+    border: 10px solid rgb(4, 52, 22);
+
+    display: flex;
+    gap: 20px;
+}
+
+
+button{
+   
+    background-color: rgb(53, 4, 4);
+    color: white;
+}
+
+
+
+.leader{
+
+    background-color: rgb(53, 11, 40);
+    color: white;
+
+}
+
+
+
+.total{
+    background-color: aqua;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
