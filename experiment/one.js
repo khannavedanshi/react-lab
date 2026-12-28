@@ -4,9 +4,61 @@ let selectButton2 = document.querySelector('.bbtn');
 let selectCount2 = document.querySelector('.bcount');
 let leader = document.querySelector('.leader');
 let selectTotal = document.querySelector('.total');
-// let submitButton= document.querySelector('.ibtn');
-// let text=document.getElementsByClassName('.inputText');
+// select  add button  
+let  AddButton=document.querySelector('.addButton');
+let ContainerDiv=document.querySelector('.container')
 
+
+//selecting input 
+let  selectInput=document.querySelector('.inputText');
+
+// extract value  from input  
+
+
+//when someone  click on add  button 
+
+AddButton.addEventListener('click',()=>{
+
+    let createDiv=document.createElement('div');
+
+    //create tag for  dish and  put dynamic dish in it  
+
+    //create tag  for count  and  when vote  button clicks count  would update initialise count
+    //with 0 initially  
+
+
+      let inputValue = selectInput.value;
+
+    let dishTag=document.createElement('h2');
+    dishTag.textContent=inputValue;
+
+    let  countTag=document.createElement('h2');
+     countTag.textContent=0;
+
+    let  voteButton=document.createElement('button');
+    voteButton.textContent="Vote";
+
+// createDiv.style.display=flex;
+// createDiv.style.flexDirection=row;
+
+
+
+
+console.log(inputValue);
+
+createDiv.append(dishTag)
+
+createDiv.append(countTag)
+
+createDiv.append(voteButton)
+
+
+ContainerDiv.append(createDiv);
+
+})
+
+
+// ContainerDiv.append(createDiv);
 
 let  total=0;
 
@@ -71,3 +123,33 @@ function updatetotal(){
 
 
 // })
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
