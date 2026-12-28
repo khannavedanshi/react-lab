@@ -3,7 +3,9 @@ let selectCount = document.querySelector('.pcount');
 let selectButton2 = document.querySelector('.bbtn');
 let selectCount2 = document.querySelector('.bcount');
 let leader = document.querySelector('.leader');
-// let selectTotal = document.querySelector('.total');
+let selectTotal = document.querySelector('.total');
+// let submitButton= document.querySelector('.ibtn');
+// let text=document.getElementsByClassName('.inputText');
 
 
 let  total=0;
@@ -16,7 +18,7 @@ selectButton.addEventListener('click',()=>{
     count=count+1
     selectCount.textContent=count;
     updateLeader();
-    // total();
+    updatetotal();
 })
 
 
@@ -25,11 +27,11 @@ selectButton2.addEventListener('click',()=>{
     count2=count2+1
     selectCount2.textContent=count2;
     updateLeader();
-    // total();
+    updatetotal();
 })
 
 
-total=count+count2;
+
 
 
 function updateLeader() {
@@ -44,12 +46,28 @@ function updateLeader() {
 
 
 
-// function total(){
-//     total+=count+count2;
-//     selectTotal.innerHTML=`${total}`;
-// }
+function updatetotal(){
+    total=count+count2;
+    selectTotal.innerHTML=`Total:${total}`;
+}
+
+
+
+
+// submitButton.addEventListener('click',()=>{
+//     let createDiv=document.createElement(div);
+
+//     let  tag1=document.createElement(h2);
+//     tag1.textContent=text.value;
+
+
+//      let  tag2=document.createElement(h2);
+//      tag2.textContent=${};
+
+//       let  tag3=document.createElement(button);
 
 
 
 
 
+// })
